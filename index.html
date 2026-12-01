@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luvmug | Cute Tumbler Store</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="#" class="logo">luvmug<span>♡</span></a>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#koleksi">Koleksi</a>
+            <a href="#tentang">Tentang</a>
+            <a href="#kontak">Kontak</a>
+        </div>
+
+        <div class="nav-actions">
+    <a href="#koleksi" class="nav-button">Shop Now ♡</a>
+    <button class="cart-toggle" onclick="bukaKeranjang()">
+        🛍️ <span id="cartCount">0</span>
+    </button>
+</div>
+    </nav>
+
+    <header class="hero" id="home">
+        <div class="hero-content">
+            <span class="eyebrow">♡ YOUR DAILY DOSE OF CUTENESS ♡</span>
+            <h1>Make Every Sip<br>Feel <span>Special.</span></h1>
+            <p>
+                Temani setiap aktivitasmu dengan tumbler
+                lucu, stylish, dan penuh warna dari Luvmug.
+            </p>
+            <a href="#koleksi" class="primary-button">Explore Collection →</a>
+            <div class="hero-note">Made with love, just for you ♡</div>
+        </div>
+
+        <div class="hero-visual">
+            <div class="hero-circle"></div>
+            <div class="hero-decoration">✿</div>
+            <div class="hero-placeholder">☕</div>
+            <span class="floating-text">sip sip hooray!</span>
+        </div>
+    </header>
+
+    <section class="benefits">
+        <div>♡ Cute Design</div>
+        <div>✿ Daily Companion</div>
+        <div>♡ Lovely Quality</div>
+        <div>✿ Made for You</div>
+    </section>
+
+    <section class="collection" id="koleksi">
+        <div class="section-heading">
+            <span>OUR LOVELY COLLECTION</span>
+            <h2>Find Your Favorite <em>Mug!</em></h2>
+            <p>Pilih tumbler favoritmu dan buat harimu lebih berwarna.</p>
+        </div>
+
+        <div class="product-list" id="daftarProduk">
+            <!-- Produk ditampilkan melalui JavaScript -->
+        </div>
+    </section>
+
+    <section class="about" id="tentang">
+        <div class="about-icon">♡</div>
+        <div>
+            <span>HELLO, LOVELY PEOPLE!</span>
+            <h2>A Little Cup of Happiness.</h2>
+            <p>
+                Luvmug hadir untuk menemani hari-harimu dengan
+                tumbler pilihan yang menggabungkan fungsi,
+                kenyamanan, dan desain yang menggemaskan.
+                Karena hal kecil juga bisa bikin bahagia!
+            </p>
+        </div>
+    </section>
+
+    <section class="contact" id="kontak">
+        <span>LET'S BE FRIENDS</span>
+        <h2>Spread Some <em>Love!</em></h2>
+        <p>Punya pertanyaan tentang produk kami? Hubungi Luvmug!</p>
+        <a href="#" class="primary-button">Contact Us ♡</a>
+    </section>
+
+    <footer>
+        <h2>luvmug<span>♡</span></h2>
+        <p>Little things, lovely moments.</p>
+        <small>© 2026 Luvmug. Made with love.</small>
+
+<!-- SHOPPING CART -->
+<div class="cart-overlay" id="cartOverlay" onclick="tutupKeranjang()"></div>
+
+<aside class="cart-panel" id="cartPanel">
+    <div class="cart-header">
+        <div>
+            <span>YOUR LITTLE SHOPPING BAG</span>
+            <h2>My Cart ♡</h2>
+        </div>
+        <button onclick="tutupKeranjang()">✕</button>
+    </div>
+
+    <div class="cart-items" id="cartItems">
+        <p class="empty-cart">Your cart is waiting for love ♡</p>
+    </div>
+
+<div class="buyer-form">
+    <h3>Delivery Details ♡</h3>
+    <p>Isi data kamu sebelum checkout ya!</p>
+
+    <input type="text" id="namaPembeli"
+        placeholder="Nama lengkap">
+
+    <input type="tel" id="hpPembeli"
+        placeholder="Nomor WhatsApp">
+
+    <textarea id="alamatPembeli"
+        placeholder="Alamat lengkap pengiriman"></textarea>
+
+    <textarea id="catatanPembeli"
+        placeholder="Catatan tambahan (opsional)"></textarea>
+</div>
+
+    <div class="cart-footer">
+        <div class="cart-total">
+            <span>Total</span>
+            <strong id="cartTotal">Rp0</strong>
+        </div>
+
+        <button class="checkout-button" onclick="checkoutCart()">
+            Checkout via WhatsApp ♡
+        </button>
+    </div>
+</aside>
+
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
